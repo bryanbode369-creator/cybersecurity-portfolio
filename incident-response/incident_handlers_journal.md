@@ -1,13 +1,6 @@
-# Incident Handler's Journal (Template)
+# Incident Handler's Journal 
 
-| Field | Entry |
-|---|---|
-| Date | |
-| Entry # | |
-| Description | |
-| Tool(s) used | |
-| The 5 W's | Who / What / When / Where / Why |
-| Additional notes | |
+
 
 ## Sample entry
 - **Date:** 2026-01-10 | **Entry:** 1
